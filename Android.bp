@@ -33,6 +33,7 @@ rust_proc_macro {
 
 rust_test_host {
     name: "strum_macros_test_src_lib",
+    host_cross_supported: false,
     crate_name: "strum_macros",
     cargo_env_compat: true,
     cargo_pkg_version: "0.25.3",
